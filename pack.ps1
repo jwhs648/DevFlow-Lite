@@ -2,7 +2,7 @@
 param([switch]$Check, [string]$OutputDirectory = (Join-Path $PSScriptRoot 'dist'))
 $ErrorActionPreference = 'Stop'
 $files = @(
-    'README.md','CHANGELOG.md','MAINTAINING.md','tests/SCENARIOS.md','install.ps1','pack.ps1',
+    'LICENSE','README.md','CHANGELOG.md','MAINTAINING.md','tests/SCENARIOS.md','install.ps1','pack.ps1',
     'skills/devflow/SKILL.md','skills/devflow/references/adopt.md','skills/devflow/references/check.md',
     'skills/devflow/references/memory.md','skills/devflow/templates/minimal.md',
     'skills/devflow/references/review.md','skills/devflow/feedback.ps1','AGENTS.md','.gitignore','tests/smoke.ps1'

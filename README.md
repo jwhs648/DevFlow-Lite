@@ -6,7 +6,7 @@
 
 换个会话，仍然知道哪些决定要保留、哪些验证没做、下一步从哪里开始。
 
-[**下载 v1.1.0**](https://github.com/jwhs648/DevFlow-Lite/releases/tag/v1.1.0) · [快速安装](#快速安装) · [常用指令](#常用指令) · [更新记录](CHANGELOG.md)
+[**下载 v1.1.0**](https://github.com/jwhs648/DevFlow-Lite/releases/tag/v1.1.0) · [快速安装](#快速安装) · [常用指令](#常用指令) · [更新记录](CHANGELOG.md) · [MIT 许可证](LICENSE)
 
 </div>
 
@@ -105,3 +105,7 @@ $tool = Join-Path $root 'skills/devflow/feedback.ps1'
 ## 给维护者
 
 修改本源码目录，勿把本机安装目录当版本库。发布前看[维护说明](MAINTAINING.md)、[验收场景](tests/SCENARIOS.md)和[更新记录](CHANGELOG.md)。
+
+## 许可证
+
+DevFlow Lite（含 v1.1.0）采用 [MIT 许可证](LICENSE)，允许商用、修改和再分发。分发软件副本或其实质性部分时，请保留版权声明和许可声明。
