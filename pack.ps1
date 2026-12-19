@@ -7,6 +7,8 @@ $files = @(
     'skills/devflow/references/memory.md','skills/devflow/templates/minimal.md',
     'skills/devflow/references/review.md','skills/devflow/feedback.ps1','AGENTS.md','.gitignore','tests/smoke.ps1'
 )
+$images = @('docs/images/cover.webp','docs/images/decision.png','docs/images/handoff.png')
+$files += $images
 $utf8 = [Text.UTF8Encoding]::new($false,$true)
 $docs = @{}
 foreach ($file in $files) {
@@ -15,6 +17,10 @@ foreach ($file in $files) {
     foreach ($segment in $file.Split('/')) {
         $part = Join-Path $part $segment
         if ((Get-Item -LiteralPath $part -Force).Attributes -band [IO.FileAttributes]::ReparsePoint) { throw "链接文件 $file" }
+    }
+    if ($file -cin $images) {
+        if (!(Test-Path -LiteralPath $path -PathType Leaf) -or !(Get-Item -LiteralPath $path).Length) { throw "检查首页配图 $file" }
+        continue
     }
     $text = $utf8.GetString([IO.File]::ReadAllBytes($path))
     if (!$text.Trim() -or $text[0] -eq [char]65279 -or !$text.EndsWith("`n")) { throw "检查编码及末尾换行 $file" }
