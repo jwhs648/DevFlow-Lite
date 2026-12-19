@@ -7,7 +7,7 @@ $files = @(
     'skills/devflow/references/memory.md','skills/devflow/templates/minimal.md',
     'skills/devflow/references/review.md','skills/devflow/feedback.ps1','AGENTS.md','.gitignore','tests/smoke.ps1'
 )
-$images = @('docs/images/cover.webp','docs/images/decision.png','docs/images/handoff.png')
+$images = @('docs/images/cover.webp','docs/images/decision.png','docs/images/handoff.png','docs/images/trail.webp')
 $files += $images
 $utf8 = [Text.UTF8Encoding]::new($false,$true)
 $docs = @{}
